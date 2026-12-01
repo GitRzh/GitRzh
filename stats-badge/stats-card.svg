@@ -8,14 +8,14 @@
   <rect class="bg" width="800" height="200"/>
 
   <rect class="box" x="10" y="10" width="245" height="180"/>
-  <text class="value" x="132" y="100">+974387</text>
+  <text class="value" x="132" y="100">+974393</text>
   <text class="label" x="132" y="135">Lines Added</text>
 
   <rect class="box" x="277" y="10" width="245" height="180"/>
-  <text class="value" x="400" y="100">-737942</text>
+  <text class="value" x="400" y="100">-737948</text>
   <text class="label" x="400" y="135">Lines Deleted</text>
 
   <rect class="box" x="545" y="10" width="245" height="180"/>
-  <text class="value" x="668" y="100">506</text>
+  <text class="value" x="668" y="100">507</text>
   <text class="label" x="668" y="135">Total Commits</text>
 </svg>
